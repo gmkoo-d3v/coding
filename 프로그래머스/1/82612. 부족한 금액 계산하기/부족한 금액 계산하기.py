@@ -1,9 +1,7 @@
 def solution(price, money, count):
 
-    for i in range(1,count+1,1):
-        
     
-        money -= (price * i)
-    
-        
+    while count:
+        money -= (price * count)
+        count -=1
     return 0 if money >= 0 else abs(money)
